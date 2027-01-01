@@ -13,7 +13,7 @@ This project secures a simulated connected milking robot that sends telemetry to
 
 ## Status
 
-- [ ] Lab 0: repo and cost guardrails
+- [x] Lab 0: repo and cost guardrails
 - [ ] Lab 1: threat model
 - [ ] Lab 2: Terraform, insecure vs secure, scanned
 - [ ] Lab 3: simulated robot with device identity, live attack tests
