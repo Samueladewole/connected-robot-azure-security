@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Device identity: never commit keys or certificates
+*.key
+*.pem
+*.pfx
+
+# Local secrets
+.env
