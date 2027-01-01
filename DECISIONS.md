@@ -19,3 +19,9 @@ One entry per decision, written when it is made.
 - **Decision:** Publish the lab publicly, describing the system generically as a connected milking robot.
 - **Why:** A public repo is evidence I can show and discuss. Naming a real company would imply client work that did not happen.
 - **Alternative considered:** A private repo. Rejected: it cannot be shown to an interviewer.
+
+## D-004: Lab subscription and region
+- **Date:** 1 January 2027
+- **Decision:** Use an Azure free-trial subscription with the spending limit left on, in the swedencentral region.
+- **Why:** The spending limit stops resources when the trial credit is used, so the card on file cannot be charged without a deliberate upgrade. Cost risk is capped by design, with the 10 USD budget alert as an early warning before the cap. Sweden Central keeps lab data in the EU and close to me.
+- **Alternative considered:** Pay-as-you-go. Rejected: no hard cap, so a forgotten resource becomes a real bill. The 30-day trial window also sets a deadline for finishing the labs.
